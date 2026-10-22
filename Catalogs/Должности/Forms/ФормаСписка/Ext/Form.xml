@@ -1,0 +1,702 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<CommandBarLocation>None</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="62"/>
+		</UsualGroup>
+		<UsualGroup name="СписокНастройкиОтбора" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные условия</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ExtendedTooltip name="СписокНастройкиОтбораРасширеннаяПодсказка" id="64"/>
+		</UsualGroup>
+		<CommandBar name="КоманднаяПанельФормы" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель формы</v8:content>
+				</v8:item>
+			</Title>
+			<CommandSource>Form</CommandSource>
+			<ExtendedTooltip name="КоманднаяПанельФормыРасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<Popup name="ПодборИзОКПДТР" id="28">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подбор из ОКПДТР</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ПодборИзОКПДТРРасширеннаяПодсказка" id="29"/>
+					<ChildItems>
+						<Button name="ФормаКомандаПодборИзКлассификатора" id="26">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПодборИзКлассификатораПрофессий</CommandName>
+							<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="ФормаКомандаПодборИзКлассификатораРасширеннаяПодсказка" id="27"/>
+						</Button>
+						<Button name="ФормаКомандаПодборИзКлассификатораДолжностей" id="30">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПодборИзКлассификатораДолжностей</CommandName>
+							<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="ФормаКомандаПодборИзКлассификатораДолжностейРасширеннаяПодсказка" id="31"/>
+						</Button>
+					</ChildItems>
+				</Popup>
+				<Button name="ФормаИзменитьВыделенные" id="67">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.ИзменитьВыделенные</CommandName>
+					<ExtendedTooltip name="ФормаИзменитьВыделенныеРасширеннаяПодсказка" id="68"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="ГруппаОтборов" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отборов</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтборовExtendedTooltip" id="19"/>
+			<ChildItems>
+				<CheckBoxField name="ПоказыватьНовыеДолжности" id="13">
+					<DataPath>ПоказыватьНовыеДолжности</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоказыватьНовыеДолжностиКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ПоказыватьНовыеДолжностиExtendedTooltip" id="20"/>
+					<Events>
+						<Event name="OnChange">ПоказыватьНовыеДолжностиПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<CheckBoxField name="ПоказыватьИсключенныеДолжности" id="15">
+					<DataPath>ПоказыватьИсключенныеДолжности</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоказыватьИсключенныеДолжностиКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ПоказыватьИсключенныеДолжностиExtendedTooltip" id="21"/>
+					<Events>
+						<Event name="OnChange">ПоказыватьИсключенныеДолжностиПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Список" id="1">
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+			</Title>
+			<AutoRefresh>true</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокExtendedTooltip" id="22"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="44">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="45"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="46"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="47">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="48"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="49"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="50">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="51"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="52"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="ValueChoice">СписокВыборЗначения</Event>
+				<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+				<Event name="BeforeLoadUserSettingsAtServer">СписокПередЗагрузкойПользовательскихНастроекНаСервере</Event>
+				<Event name="OnUpdateUserSettingSetAtServer">СписокПриОбновленииСоставаПользовательскихНастроекНаСервере</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="Код" id="69">
+					<DataPath>Список.Код</DataPath>
+					<ContextMenu name="КодКонтекстноеМеню" id="70"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="71"/>
+				</LabelField>
+				<LabelField name="Наименование" id="4">
+					<DataPath>Список.Наименование</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<Width>30</Width>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеExtendedTooltip" id="23"/>
+				</LabelField>
+				<ColumnGroup name="ГруппаГрейд" id="59">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Грейд</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаГрейдРасширеннаяПодсказка" id="60"/>
+				</ColumnGroup>
+				<CheckBoxField name="ВведенаВШтатноеРасписание" id="32">
+					<DataPath>Список.ВведенаВШтатноеРасписание</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Введена</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВведенаВШтатноеРасписаниеКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ВведенаВШтатноеРасписаниеРасширеннаяПодсказка" id="34"/>
+				</CheckBoxField>
+				<LabelField name="ДатаВвода" id="35">
+					<DataPath>Список.ДатаВвода</DataPath>
+					<Width>10</Width>
+					<ContextMenu name="ДатаВводаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ДатаВводаРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<CheckBoxField name="ИсключенаИзШтатногоРасписания" id="38">
+					<DataPath>Список.ИсключенаИзШтатногоРасписания</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исключена</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ИсключенаИзШтатногоРасписанияКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ИсключенаИзШтатногоРасписанияРасширеннаяПодсказка" id="40"/>
+				</CheckBoxField>
+				<LabelField name="ДатаИсключения" id="41">
+					<DataPath>Список.ДатаИсключения</DataPath>
+					<Width>10</Width>
+					<ContextMenu name="ДатаИсключенияКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ДатаИсключенияРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<LabelField name="СвязаннаяДолжность" id="72">
+					<DataPath>Список.СвязаннаяДолжность</DataPath>
+					<ContextMenu name="СвязаннаяДолжностьКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="СвязаннаяДолжностьРасширеннаяПодсказка" id="74"/>
+				</LabelField>
+				<LabelField name="Ссылка" id="53">
+					<DataPath>Список.Ссылка</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="55"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Ссылка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СправочникДолжности.Ссылка,
+	СправочникДолжности.Код, //БТ++
+	СправочникДолжности.Родитель, //БТ++ 
+	СправочникДолжности.СвязаннаяДолжность, //БТ++
+	СправочникДолжности.ПометкаУдаления,
+	СправочникДолжности.Наименование,
+	СправочникДолжности.РеквизитДопУпорядочивания,
+	СправочникДолжности.ДатаВвода,
+	СправочникДолжности.ИсключенаИзШтатногоРасписания,
+	СправочникДолжности.ДатаИсключения,
+	СправочникДолжности.ВведенаВШтатноеРасписание,
+	СправочникДолжности.ЯвляетсяДолжностьюЛетногоЭкипажа,
+	СправочникДолжности.ЯвляетсяШахтерскойДолжностью,
+	СправочникДолжности.ЯвляетсяФармацевтическойДолжностью,
+	СправочникДолжности.ОснованиеДосрочногоНазначенияПенсии,
+	СправочникДолжности.ВзимаютсяВзносыЗаЗанятыхНаРаботахСДосрочнойПенсией,
+	СправочникДолжности.КатегорияВоинскогоУчета,
+	СправочникДолжности.КатегорияУчетаЗабронированных,
+	СправочникДолжности.ЛетноПодъемныйСостав,
+	СправочникДолжности.Плавсостав,
+	СтрокиОтчетностиМониторингаРаботниковСоциальнойСферы.СтрокаОтчетностиМониторингаРаботниковСоциальнойСферы,
+	СправочникДолжности.ОсобыеУсловияТрудаПФР,
+	СправочникДолжности.КодПозицииСпискаПФР,
+	СправочникДолжности.НаименованиеКраткое,
+	СправочникДолжности.ТарифнаяСетка,
+	СправочникДолжности.РазрядКатегория,
+	СправочникДолжности.ТарифнаяСеткаНадбавки,
+	СправочникДолжности.РазрядКатегорияНадбавки,
+	"Грейд" КАК Грейд,
+	СправочникДолжности.Предопределенный,
+	СправочникДолжности.ИмяПредопределенныхДанных
+ИЗ
+	Справочник.Должности КАК СправочникДолжности
+		{ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтрокиОтчетностиМониторингаРаботниковСоциальнойСферы КАК СтрокиОтчетностиМониторингаРаботниковСоциальнойСферы
+		ПО СправочникДолжности.Ссылка = СтрокиОтчетностиМониторингаРаботниковСоциальнойСферы.Должность}</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КодПозицииСпискаПФР</dcssch:dataPath>
+					<dcssch:field>КодПозицииСпискаПФР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Код</dcssch:dataPath>
+					<dcssch:field>Код</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВыплачиваетсяНадбавкаЗаВредность</dcssch:dataPath>
+					<dcssch:field>ВыплачиваетсяНадбавкаЗаВредность</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПроцентНадбавкиЗаВредность</dcssch:dataPath>
+					<dcssch:field>ПроцентНадбавкиЗаВредность</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьОснованиеДосрочногоНазначенияПенсии</dcssch:dataPath>
+					<dcssch:field>УдалитьОснованиеДосрочногоНазначенияПенсии</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РазрядКатегория</dcssch:dataPath>
+					<dcssch:field>РазрядКатегория</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьСтрокаОтчетностиМониторингаРаботниковСоциальнойСферы</dcssch:dataPath>
+					<dcssch:field>УдалитьСтрокаОтчетностиМониторингаРаботниковСоциальнойСферы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьОсобыеУсловияТрудаПФР</dcssch:dataPath>
+					<dcssch:field>УдалитьОсобыеУсловияТрудаПФР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КоличествоДнейДополнительногоОтпускаВГод</dcssch:dataPath>
+					<dcssch:field>КоличествоДнейДополнительногоОтпускаВГод</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Грейд</dcssch:dataPath>
+					<dcssch:field>Грейд</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Грейд</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РаботаСКоронавирусом</dcssch:dataPath>
+					<dcssch:field>РаботаСКоронавирусом</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОКПДТРКод</dcssch:dataPath>
+					<dcssch:field>ОКПДТРКод</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОКПДТРКЧ</dcssch:dataPath>
+					<dcssch:field>ОКПДТРКЧ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОКПДТРКатегория</dcssch:dataPath>
+					<dcssch:field>ОКПДТРКатегория</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КатегорияУчетаЗабронированных</dcssch:dataPath>
+					<dcssch:field>КатегорияУчетаЗабронированных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОКЗКод</dcssch:dataPath>
+					<dcssch:field>ОКЗКод</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТарифнаяСетка</dcssch:dataPath>
+					<dcssch:field>ТарифнаяСетка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ХарактерВыполняемыхРаботПФР</dcssch:dataPath>
+					<dcssch:field>ХарактерВыполняемыхРаботПФР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЯвляетсяШахтерскойДолжностью</dcssch:dataPath>
+					<dcssch:field>ЯвляетсяШахтерскойДолжностью</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидСтажаШахтеров</dcssch:dataPath>
+					<dcssch:field>ВидСтажаШахтеров</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПервичныеДокументыПФР</dcssch:dataPath>
+					<dcssch:field>ПервичныеДокументыПФР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудоваяФункция</dcssch:dataPath>
+					<dcssch:field>ТрудоваяФункция</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеДляЗаписейОТрудовойДеятельности</dcssch:dataPath>
+					<dcssch:field>НаименованиеДляЗаписейОТрудовойДеятельности</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидСтажаЛетныхЭкипажей</dcssch:dataPath>
+					<dcssch:field>ВидСтажаЛетныхЭкипажей</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Наименование</dcssch:dataPath>
+					<dcssch:field>Наименование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Специальности</dcssch:dataPath>
+					<dcssch:field>Специальности</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗависимыеСтажи</dcssch:dataPath>
+					<dcssch:field>ЗависимыеСтажи</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РеквизитДопУпорядочивания</dcssch:dataPath>
+					<dcssch:field>РеквизитДопУпорядочивания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаВвода</dcssch:dataPath>
+					<dcssch:field>ДатаВвода</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
+					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИсключенаИзШтатногоРасписания</dcssch:dataPath>
+					<dcssch:field>ИсключенаИзШтатногоРасписания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
+					<dcssch:field>Предопределенный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаИсключения</dcssch:dataPath>
+					<dcssch:field>ДатаИсключения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВведенаВШтатноеРасписание</dcssch:dataPath>
+					<dcssch:field>ВведенаВШтатноеРасписание</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЯвляетсяДолжностьюЛетногоЭкипажа</dcssch:dataPath>
+					<dcssch:field>ЯвляетсяДолжностьюЛетногоЭкипажа</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЯвляетсяФармацевтическойДолжностью</dcssch:dataPath>
+					<dcssch:field>ЯвляетсяФармацевтическойДолжностью</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОснованиеДосрочногоНазначенияПенсии</dcssch:dataPath>
+					<dcssch:field>ОснованиеДосрочногоНазначенияПенсии</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВзимаютсяВзносыЗаЗанятыхНаРаботахСДосрочнойПенсией</dcssch:dataPath>
+					<dcssch:field>ВзимаютсяВзносыЗаЗанятыхНаРаботахСДосрочнойПенсией</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КатегорияВоинскогоУчета</dcssch:dataPath>
+					<dcssch:field>КатегорияВоинскогоУчета</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЛетноПодъемныйСостав</dcssch:dataPath>
+					<dcssch:field>ЛетноПодъемныйСостав</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Плавсостав</dcssch:dataPath>
+					<dcssch:field>Плавсостав</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтрокаОтчетностиМониторингаРаботниковСоциальнойСферы</dcssch:dataPath>
+					<dcssch:field>СтрокаОтчетностиМониторингаРаботниковСоциальнойСферы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОсобыеУсловияТрудаПФР</dcssch:dataPath>
+					<dcssch:field>ОсобыеУсловияТрудаПФР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеКраткое</dcssch:dataPath>
+					<dcssch:field>НаименованиеКраткое</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТарифнаяСеткаНадбавки</dcssch:dataPath>
+					<dcssch:field>ТарифнаяСеткаНадбавки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РазрядКатегорияНадбавки</dcssch:dataPath>
+					<dcssch:field>РазрядКатегорияНадбавки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеВинительныйПадеж</dcssch:dataPath>
+					<dcssch:field>НаименованиеВинительныйПадеж</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеНаКазахскомЯзыке</dcssch:dataPath>
+					<dcssch:field>НаименованиеНаКазахскомЯзыке</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеРодительныйПадеж</dcssch:dataPath>
+					<dcssch:field>НаименованиеРодительныйПадеж</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеДательныйПадеж</dcssch:dataPath>
+					<dcssch:field>НаименованиеДательныйПадеж</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеТворительныйПадеж</dcssch:dataPath>
+					<dcssch:field>НаименованиеТворительныйПадеж</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Родитель</dcssch:dataPath>
+					<dcssch:field>Родитель</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СвязаннаяДолжность</dcssch:dataPath>
+					<dcssch:field>СвязаннаяДолжность</dcssch:field>
+				</Field>
+				<MainTable>Catalog.Должности</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>РеквизитДопУпорядочивания</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПоказыватьИсключенныеДолжности" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать исключенные должности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьШтатноеРасписание</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПоказыватьНовыеДолжности" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать новые должности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьШтатноеРасписание</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПараметрыПодключаемыхКоманд" id="4">
+			<Type/>
+		</Attribute>
+		<Attribute name="СписокПодобранных" id="5">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВыбранныеДолжности" id="6">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Должности</v8:Type>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ИсключенаИзШтатногоРасписания</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ДатаИсключения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ПоказыватьИсключенныеДолжности</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>Список</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Список.Ссылка</dcsset:left>
+						<dcsset:comparisonType>InList</dcsset:comparisonType>
+						<dcsset:right xsi:type="v8:ValueListType">
+							<v8:valueType/>
+							<v8:lastId xsi:type="xs:decimal">-1</v8:lastId>
+						</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:ТекстПодобранногоЗначенияЦвет</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+				<dcsset:presentation xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Выделение подобранных</v8:content>
+					</v8:item>
+				</dcsset:presentation>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ПодборИзКлассификатораПрофессий" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Профессии рабочих</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор информации из общероссийского классификатор а профессий рабочих, должностей служащих и тарифных разрядов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборИзКлассификатораПрофессий</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПодборИзКлассификатораДолжностей" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Должности служащих</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор информации из общероссийского классификатор а профессий рабочих, должностей служащих и тарифных разрядов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборИзКлассификатораДолжностей</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ИзменитьВыделенные" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить выделенные объекты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить выделенные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьВыделенные</Action>
+		</Command>
+	</Commands>
+</Form>

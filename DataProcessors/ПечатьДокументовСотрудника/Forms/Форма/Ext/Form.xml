@@ -1,0 +1,459 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="Выполнить" id="7">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПечатьДокументов</CommandName>
+				<ExtendedTooltip name="ВыполнитьРасширеннаяПодсказка" id="8"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Сотрудник" id="1">
+			<DataPath>Объект.Сотрудник</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СотрудникКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">СотрудникПриИзменении</Event>
+			</Events>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="35"/>
+			<ChildItems>
+				<Page name="ГруппаПечать" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Печать</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа печать</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПрием" id="18">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прием</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа прием</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаПриемРасширеннаяПодсказка" id="19"/>
+							<ChildItems>
+								<CheckBoxField name="ПечатьТрудовойДоговор" id="4">
+									<DataPath>Объект.ПечатьТрудовойДоговор</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьТрудовойДоговорКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ПечатьТрудовойДоговорРасширеннаяПодсказка" id="6"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьПриказОПриеме" id="9">
+									<DataPath>Объект.ПечатьПриказОПриеме</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказОПриемеКонтекстноеМеню" id="10"/>
+									<ExtendedTooltip name="ПечатьПриказОПриемеРасширеннаяПодсказка" id="11"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьДоговорМОТ" id="12">
+									<DataPath>Объект.ПечатьДоговорМОТ</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьДоговорМОТКонтекстноеМеню" id="13"/>
+									<ExtendedTooltip name="ПечатьДоговорМОТРасширеннаяПодсказка" id="14"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьСоглашениеОКонфеденциальности" id="15">
+									<DataPath>Объект.ПечатьСоглашениеОКонфеденциальности</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьСоглашениеОКонфеденциальностиКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="ПечатьСоглашениеОКонфеденциальностиРасширеннаяПодсказка" id="17"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПеремещение" id="20">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Перемещение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа перемещение</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаПеремещениеРасширеннаяПодсказка" id="21"/>
+							<ChildItems>
+								<CheckBoxField name="ПечатьДопСоглашениеПеремещение" id="22">
+									<DataPath>Объект.ПечатьДопСоглашениеПеремещение</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьДопСоглашениеПеремещениеКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ПечатьДопСоглашениеПеремещениеРасширеннаяПодсказка" id="24"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьДопСоглашениеИзменениеОклада" id="40">
+									<DataPath>Объект.ПечатьДопСоглашениеИзменениеОклада</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьДопСоглашениеИзменениеОкладаКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="ПечатьДопСоглашениеИзменениеОкладаРасширеннаяПодсказка" id="42"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьПриказПеремещение" id="43">
+									<DataPath>Объект.ПечатьПриказПеремещение</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказПеремещениеКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ПечатьПриказПеремещениеРасширеннаяПодсказка" id="45"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПродление" id="76">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Продление</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа продление</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаПродлениеРасширеннаяПодсказка" id="77"/>
+							<ChildItems>
+								<InputField name="ДатаС" id="78">
+									<DataPath>Объект.ДатаС</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДатаСКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ДатаСРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ДатаПо" id="81">
+									<DataPath>Объект.ДатаПо</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДатаПоКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ДатаПоРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<CheckBoxField name="ПечатьДопСоглашениеПродление" id="73">
+									<DataPath>Объект.ПечатьДопСоглашениеПродление</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьДопСоглашениеПродлениеКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="ПечатьДопСоглашениеПродлениеРасширеннаяПодсказка" id="75"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДистанционка" id="84">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дистанционка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дистанционка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаДистанционкаРасширеннаяПодсказка" id="85"/>
+							<ChildItems>
+								<InputField name="ДатаДисС" id="86">
+									<DataPath>Объект.ДатаДисС</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДатаДисСКонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="ДатаДисСРасширеннаяПодсказка" id="88"/>
+								</InputField>
+								<InputField name="ДатаДисПо" id="89">
+									<DataPath>Объект.ДатаДисПо</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДатаДисПоКонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="ДатаДисПоРасширеннаяПодсказка" id="91"/>
+								</InputField>
+								<CheckBoxField name="ПечатьДистанционка" id="92">
+									<DataPath>Объект.ПечатьДистанционка</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьДистанционкаКонтекстноеМеню" id="93"/>
+									<ExtendedTooltip name="ПечатьДистанционкаРасширеннаяПодсказка" id="94"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКомандировка" id="54">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Командировка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа командировка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаКомандировкаРасширеннаяПодсказка" id="55"/>
+							<ChildItems>
+								<CheckBoxField name="ПечатьПриказКомандировка" id="56">
+									<DataPath>Объект.ПечатьПриказКомандировка</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказКомандировкаКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ПечатьПриказКомандировкаРасширеннаяПодсказка" id="58"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтпуск" id="62">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отпуск</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отпуск</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаОтпускРасширеннаяПодсказка" id="63"/>
+							<ChildItems>
+								<CheckBoxField name="ПечатьПриказОтпуск" id="64">
+									<DataPath>Объект.ПечатьПриказОтпуск</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказОтпускКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ПечатьПриказОтпускРасширеннаяПодсказка" id="66"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПечатьПриказОтпускСоциальный" id="67">
+									<DataPath>Объект.ПечатьПриказОтпускСоциальный</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказОтпускСоциальныйКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ПечатьПриказОтпускСоциальныйРасширеннаяПодсказка" id="69"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаУвольнение" id="46">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Увольнение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа увольнение</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаУвольнениеРасширеннаяПодсказка" id="47"/>
+							<ChildItems>
+								<CheckBoxField name="ПечатьПриказУвольнение" id="48">
+									<DataPath>Объект.ПечатьПриказУвольнение</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПечатьПриказУвольнениеКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ПечатьПриказУвольнениеРасширеннаяПодсказка" id="50"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДокументы" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа документы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДокументыРасширеннаяПодсказка" id="39"/>
+					<ChildItems>
+						<InputField name="ДокументПриема" id="25">
+							<DataPath>Объект.ДокументПриема</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прием</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ChoiceButton>false</ChoiceButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<OpenButton>true</OpenButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ДокументПриемаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ДокументПриемаРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="ДокументПеревод" id="28">
+							<DataPath>Объект.ДокументПеревод</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Перевод</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДокументПереводКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ДокументПереводРасширеннаяПодсказка" id="30"/>
+							<Events>
+								<Event name="StartChoice">ДокументПереводНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДокументКомандировка" id="51">
+							<DataPath>Объект.ДокументКомандировка</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Командировка</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДокументКомандировкаКонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="ДокументКомандировкаРасширеннаяПодсказка" id="53"/>
+							<Events>
+								<Event name="StartChoice">ДокументКомандировкаНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДокументОтпуск" id="59">
+							<DataPath>Объект.ДокументОтпуск</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отпуск</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДокументОтпускКонтекстноеМеню" id="60"/>
+							<ExtendedTooltip name="ДокументОтпускРасширеннаяПодсказка" id="61"/>
+							<Events>
+								<Event name="StartChoice">ДокументОтпускНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДокументОтпускСоциальный" id="70">
+							<DataPath>Объект.ДокументОтпускСоциальный</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отпуск социальный</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ChoiceButton>true</ChoiceButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДокументОтпускСоциальныйКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="ДокументОтпускСоциальныйРасширеннаяПодсказка" id="72"/>
+							<Events>
+								<Event name="StartChoice">ДокументОтпускСоциальныйНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДокументУвольнение" id="31">
+							<DataPath>Объект.ДокументУвольнение</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Увольнение</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>false</DropListButton>
+							<ChoiceButton>false</ChoiceButton>
+							<ClearButton>false</ClearButton>
+							<SpinButton>false</SpinButton>
+							<OpenButton>true</OpenButton>
+							<CreateButton>false</CreateButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ДокументУвольнениеКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ДокументУвольнениеРасширеннаяПодсказка" id="33"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПечатьДокументовСотрудника</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПечатьДокументов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать документов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьДокументов</Action>
+		</Command>
+	</Commands>
+</Form>
