@@ -3690,6 +3690,7 @@
 			<CommonModule>ЭлектронныйДокументооборотСФСС</CommonModule>
 			<CommonModule>ЭлектронныйДокументооборотСФССКлиент</CommonModule>
 			<CommonModule>sky_ОбменПоПлануОбмена</CommonModule>
+			<CommonModule>dev_ПремияОтПлана</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия_ЗУПИПЗУ</CommonModule>
 			<CommonModule>БТ_ОбщийМодульСервер</CommonModule>

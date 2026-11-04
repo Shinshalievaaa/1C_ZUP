@@ -789,6 +789,14 @@
 											<ContextMenu name="РаботаВСельскомХозяйствеКонтекстноеМеню" id="434"/>
 											<ExtendedTooltip name="РаботаВСельскомХозяйствеРасширеннаяПодсказка" id="435"/>
 										</CheckBoxField>
+										<CheckBoxField name="ПремияОтПлана" id="609">
+											<DataPath>Объект.ПремияОтПлана</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПремияОтПланаКонтекстноеМеню" id="610"/>
+											<ExtendedTooltip name="ПремияОтПланаРасширеннаяПодсказка" id="611"/>
+										</CheckBoxField>
 										<UsualGroup name="ГруппаМедицина" id="566">
 											<Title>
 												<v8:item>

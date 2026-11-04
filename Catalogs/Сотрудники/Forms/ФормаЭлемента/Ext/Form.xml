@@ -1297,6 +1297,14 @@
 						<Event name="OnChange">ВАрхивеПриИзменении</Event>
 					</Events>
 				</CheckBoxField>
+				<CheckBoxField name="ПремияОтПлана" id="1587">
+					<DataPath>Сотрудник.ПремияОтПлана</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПремияОтПланаКонтекстноеМеню" id="1588"/>
+					<ExtendedTooltip name="ПремияОтПланаРасширеннаяПодсказка" id="1589"/>
+				</CheckBoxField>
 			</ChildItems>
 		</UsualGroup>
 	</ChildItems>
