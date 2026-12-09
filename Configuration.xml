@@ -5373,6 +5373,7 @@
 			<Constant>ЧасовойПоясОбластиДанных</Constant>
 			<Constant>ДатаКорректировкиВеденияУчетаПоДаннымНВО</Constant>
 			<Constant>ЭтоАвтономноеРабочееМесто</Constant>
+			<Constant>АвтоматическиУчитыватьПовышениеКакИндексацию</Constant>
 			<CommonForm>АвтономнаяРабота</CommonForm>
 			<CommonForm>АвтономнаяРаботаВМоделиСервиса</CommonForm>
 			<CommonForm>АнализПремийВСреднемЗаработке</CommonForm>

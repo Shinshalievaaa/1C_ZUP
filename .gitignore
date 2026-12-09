@@ -19,3 +19,5 @@
 
 *.cf
 *.cfe
+/ExternalDataProcessors/
+/data_for_analysis/
