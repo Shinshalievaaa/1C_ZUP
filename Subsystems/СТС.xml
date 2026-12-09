@@ -23,7 +23,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.СоздатьАктыГПХ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПечатьДокументовСотрудника</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеKPI</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.АвтоматическиУчитыватьПовышениеКакИндексацию</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.dev_АвтоматическиУчитыватьПовышениеКакИндексацию</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
