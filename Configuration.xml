@@ -3691,6 +3691,7 @@
 			<CommonModule>ЭлектронныйДокументооборотСФССКлиент</CommonModule>
 			<CommonModule>sky_ОбменПоПлануОбмена</CommonModule>
 			<CommonModule>dev_ПремияОтПлана</CommonModule>
+			<CommonModule>dev_ИндексацияЗаработка</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия_ЗУПИПЗУ</CommonModule>
 			<CommonModule>БТ_ОбщийМодульСервер</CommonModule>
@@ -5373,6 +5374,7 @@
 			<Constant>ЧасовойПоясОбластиДанных</Constant>
 			<Constant>ДатаКорректировкиВеденияУчетаПоДаннымНВО</Constant>
 			<Constant>ЭтоАвтономноеРабочееМесто</Constant>
+			<Constant>dev_АвтоматическиУчитыватьПовышениеКакИндексацию</Constant>
 			<CommonForm>АвтономнаяРабота</CommonForm>
 			<CommonForm>АвтономнаяРаботаВМоделиСервиса</CommonForm>
 			<CommonForm>АнализПремийВСреднемЗаработке</CommonForm>

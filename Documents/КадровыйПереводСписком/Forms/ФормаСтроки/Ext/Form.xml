@@ -6509,6 +6509,16 @@
 		<Attribute name="Основание" id="99">
 			<Type/>
 		</Attribute>
+		<Attribute name="dev_ИндексацияСнятаВручную" id="103">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="dev_ИндексацияОбязательна" id="102">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 		<Attribute name="ТекущаяСовокупнаяТарифнаяСтавка" id="100">
 			<Type>
 				<v8:Type>xs:decimal</v8:Type>
