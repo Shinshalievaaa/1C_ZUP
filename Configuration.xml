@@ -3691,6 +3691,7 @@
 			<CommonModule>ЭлектронныйДокументооборотСФССКлиент</CommonModule>
 			<CommonModule>sky_ОбменПоПлануОбмена</CommonModule>
 			<CommonModule>dev_ПремияОтПлана</CommonModule>
+			<CommonModule>dev_ПлатежноеПоручениеЗарплата</CommonModule>
 			<CommonModule>dev_ИндексацияЗаработка</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия</CommonModule>
 			<CommonModule>sky_ОбменДаннымиСобытия_ЗУПИПЗУ</CommonModule>
