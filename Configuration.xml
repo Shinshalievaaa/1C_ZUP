@@ -4227,6 +4227,7 @@
 			<EventSubscription>sky_ОбменДаннымиПередЗаписьюРегистра_ЗУПИПЗУ</EventSubscription>
 			<EventSubscription>sky_ОбменДаннымиПередЗаписьюДокумента_ЗУПУТ</EventSubscription>
 			<EventSubscription>sky_ОбменДаннымиПередЗаписьюДокумента_ЗУПБУ</EventSubscription>
+			<EventSubscription>dev_СпособОтраженияТорговойКомандыПередЗаписью</EventSubscription>
 			<ScheduledJob>ВсеОбновленияНовостей</ScheduledJob>
 			<ScheduledJob>ЗагрузкаКурсовВалют</ScheduledJob>
 			<ScheduledJob>ЗагрузкаСпискаБанковОбменСБанками</ScheduledJob>

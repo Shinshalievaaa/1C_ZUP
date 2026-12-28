@@ -463,6 +463,51 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
+			<Attribute uuid="f2409762-29da-435f-82ad-6c0b5936acb4">
+				<Properties>
+					<Name>dev_ДляТорговойКоманды</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для торговой команды</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>dev 2026-12-28, способ отражения зарплаты торговой команды; принадлежность к ТК определяется по признаку ПремияОтПлана</Comment>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способ отражения зарплаты сотрудников торговой команды (оклад, отпускные, больничные и другие начисления без своего способа в карточке). Принадлежность к торговой команде определяется по признаку «Премия от плана» в карточке сотрудника или подразделения. Способ подставляется вместо настроек подразделения и организации. Признак можно установить только у одного способа.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
 			<TabularSection uuid="b18c41c1-ed99-46e2-94d2-b26189540e84">
 				<InternalInfo>
 					<xr:GeneratedType name="CatalogTabularSection.СпособыОтраженияЗарплатыВБухУчете.ДополнительныеРеквизиты" category="TabularSection">
