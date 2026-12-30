@@ -50,6 +50,14 @@
 			<ContextMenu name="ВАрхивеКонтекстноеМеню" id="38"/>
 			<ExtendedTooltip name="ВАрхивеРасширеннаяПодсказка" id="39"/>
 		</CheckBoxField>
+		<CheckBoxField name="dev_ДляТорговойКоманды" id="46">
+			<DataPath>Объект.dev_ДляТорговойКоманды</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="dev_ДляТорговойКомандыКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="dev_ДляТорговойКомандыРасширеннаяПодсказка" id="48"/>
+		</CheckBoxField>
 		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="35">
 			<Title>
 				<v8:item>
